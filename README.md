@@ -6,4 +6,5 @@
  \__|_| |_|\___/|_| |_|_|\_\ .__/ \__,_|\__,_|
                            |_|
 ```
-my puter
+quickStart gets all of the tools i need onto a new distro
+just clone and put things where they are supposed to go
