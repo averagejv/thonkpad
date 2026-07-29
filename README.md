@@ -8,3 +8,5 @@
 ```
 quickStart gets all of the tools i need onto a new distro
 just clone and put things where they are supposed to go
+
+clean up the mess that this is soon
